@@ -1,0 +1,6 @@
+{
+  "name": "NutriGo",
+  "description": "Aplikasi Bisnis Pemesanan Makanan Sehat untuk Orang Sibuk (Mahasiswa & Pekerja Muda) — Konsep Bisnis, Validasi Pasar, dan Simulasi Prototipe Interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
